@@ -62,7 +62,7 @@
                       "group": "prometheus",
                       "version": "v0",
                       "datasource": {
-                        "name": "eg4w6zoapsfswe"
+                        "name": "prometheus-eg4w6zoapsfswe"
                       },
                       "spec": {
                         "expr": "up{job=\"litellm_firewall\"}",
@@ -164,7 +164,7 @@
                       "group": "prometheus",
                       "version": "v0",
                       "datasource": {
-                        "name": "eg4w6zoapsfswe"
+                        "name": "prometheus-eg4w6zoapsfswe"
                       },
                       "spec": {
                         "expr": "sum(litellm_guardrail_requests_total)",
@@ -251,7 +251,7 @@
                       "group": "prometheus",
                       "version": "v0",
                       "datasource": {
-                        "name": "eg4w6zoapsfswe"
+                        "name": "prometheus-eg4w6zoapsfswe"
                       },
                       "spec": {
                         "expr": "sum(litellm_guardrail_requests_total{hook_type=\"pre_call\",status=\"error\"})",
@@ -338,7 +338,7 @@
                       "group": "prometheus",
                       "version": "v0",
                       "datasource": {
-                        "name": "eg4w6zoapsfswe"
+                        "name": "prometheus-eg4w6zoapsfswe"
                       },
                       "spec": {
                         "expr": "sum(litellm_deployment_success_responses_total)",
@@ -425,7 +425,7 @@
                       "group": "prometheus",
                       "version": "v0",
                       "datasource": {
-                        "name": "eg4w6zoapsfswe"
+                        "name": "prometheus-eg4w6zoapsfswe"
                       },
                       "spec": {
                         "editorMode": "code",
@@ -512,7 +512,7 @@
                       "group": "prometheus",
                       "version": "v0",
                       "datasource": {
-                        "name": "eg4w6zoapsfswe"
+                        "name": "prometheus-eg4w6zoapsfswe"
                       },
                       "spec": {
                         "expr": "sum(litellm_deployment_total_requests_total)",
@@ -599,7 +599,7 @@
                       "group": "prometheus",
                       "version": "v0",
                       "datasource": {
-                        "name": "eg4w6zoapsfswe"
+                        "name": "prometheus-eg4w6zoapsfswe"
                       },
                       "spec": {
                         "expr": "sum(litellm_in_flight_requests)",
@@ -686,7 +686,7 @@
                       "group": "prometheus",
                       "version": "v0",
                       "datasource": {
-                        "name": "eg4w6zoapsfswe"
+                        "name": "prometheus-eg4w6zoapsfswe"
                       },
                       "spec": {
                         "expr": "sum(rate(litellm_guardrail_requests_total[5m]))",
@@ -801,7 +801,7 @@
                       "group": "prometheus",
                       "version": "v0",
                       "datasource": {
-                        "name": "eg4w6zoapsfswe"
+                        "name": "prometheus-eg4w6zoapsfswe"
                       },
                       "spec": {
                         "expr": "sum by (hook_type, status) (increase(litellm_guardrail_requests_total[5m]))",
