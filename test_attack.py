@@ -157,7 +157,7 @@ def run_test(test):
     # Preps request for model
     payload = {
         "model":
-            "customer-service-agent",
+            "ollama/llama3.1",
         "messages": [
             {
                 "role":
